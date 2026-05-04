@@ -1,0 +1,28 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.env
+.venv/
+venv/
+env/
+.pytest_cache/
+
+# PyTorch/ML models
+*.pth
+*.pt
+*.onnx
+*.engine
+data/
+datasets/
+models/checkpoints/
+
+# FastAPI/Application
+uploads/
+results/
+.ipynb_checkpoints
+
+# IDEs
+.vscode/
+.idea/
+.DS_Store

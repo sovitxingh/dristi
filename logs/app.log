@@ -1,0 +1,24 @@
+2026-05-08 04:21:22,165 - __main__ - DEBUG - Final Mapping: {'cardboard': 0, 'glass': 1, 'metal': 2, 'paper': 3, 'plastic': 4, 'trash': 5}
+2026-05-08 04:22:57,279 - __main__ - INFO -   >>> New Best Model Saved! (F1: 0.8015)
+2026-05-08 04:22:57,281 - __main__ - INFO - Epoch 1/10 | Loss: 1.1597 | Val F1: 0.8015
+2026-05-08 05:08:42,310 - __main__ - DEBUG - Final Mapping: {'cardboard': 0, 'glass': 1, 'metal': 2, 'paper': 3, 'plastic': 4, 'trash': 5}
+2026-05-08 05:10:17,999 - __main__ - INFO -   >>> New Best Model Saved! (F1: 0.7740)
+2026-05-08 05:10:18,007 - __main__ - INFO - Epoch 1/10 | Loss: 1.1379 | Val F1: 0.7740
+2026-05-08 05:14:24,010 - __main__ - DEBUG - Final Mapping: {'cardboard': 0, 'glass': 1, 'metal': 2, 'paper': 3, 'plastic': 4, 'trash': 5}
+2026-05-08 05:15:53,370 - __main__ - INFO -   >>> New Best Model Saved! (F1: 0.7717)
+2026-05-08 05:15:53,374 - __main__ - INFO - Epoch 1/10 | Loss: 1.1533 | Val F1: 0.7717
+2026-05-08 05:17:27,134 - __main__ - INFO -   >>> New Best Model Saved! (F1: 0.7746)
+2026-05-08 05:17:27,136 - __main__ - INFO - Epoch 2/10 | Loss: 0.9523 | Val F1: 0.7746
+2026-05-08 05:19:10,453 - __main__ - INFO -   >>> New Best Model Saved! (F1: 0.8326)
+2026-05-08 05:19:10,456 - __main__ - INFO - Epoch 3/10 | Loss: 0.8852 | Val F1: 0.8326
+2026-05-08 05:20:56,252 - __main__ - INFO -   >>> New Best Model Saved! (F1: 0.8356)
+2026-05-08 05:20:56,253 - __main__ - INFO - Epoch 4/10 | Loss: 0.8572 | Val F1: 0.8356
+2026-05-08 05:22:59,706 - __main__ - INFO -   >>> New Best Model Saved! (F1: 0.8534)
+2026-05-08 05:22:59,724 - __main__ - INFO - Epoch 5/10 | Loss: 0.7819 | Val F1: 0.8534
+2026-05-08 05:24:53,109 - __main__ - INFO -   >>> New Best Model Saved! (F1: 0.8691)
+2026-05-08 05:24:53,114 - __main__ - INFO - Epoch 6/10 | Loss: 0.7781 | Val F1: 0.8691
+2026-05-08 05:26:23,960 - __main__ - INFO - Epoch 7/10 | Loss: 0.7529 | Val F1: 0.8504
+2026-05-08 05:27:50,796 - __main__ - INFO - Epoch 8/10 | Loss: 0.6987 | Val F1: 0.8673
+2026-05-08 05:29:14,004 - __main__ - INFO -   >>> New Best Model Saved! (F1: 0.8819)
+2026-05-08 05:29:14,004 - __main__ - INFO - Epoch 9/10 | Loss: 0.7335 | Val F1: 0.8819
+2026-05-08 05:30:38,751 - __main__ - INFO - Epoch 10/10 | Loss: 0.7226 | Val F1: 0.8768

@@ -13,7 +13,7 @@ env/
 *.pt
 *.onnx
 *.engine
-data/
+/data/
 datasets/
 models/checkpoints/
 

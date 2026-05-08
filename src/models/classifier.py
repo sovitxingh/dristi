@@ -3,7 +3,7 @@ import torch.optim as optim
 from torchvision.models import mobilenet_v3_large, MobileNet_V3_Large_Weights
 
 def create_model(num_classes: int, 
-                 device: str):
+                 device: str) -> nn.Module:
     weights=MobileNet_V3_Large_Weights.DEFAULT
     model = mobilenet_v3_large(weights=weights)
 
@@ -18,7 +18,7 @@ def create_model(num_classes: int,
 def get_optimizer(model, 
                   lr_base: float, 
                   lr_head: float, 
-                  weight_decay: float):
+                  weight_decay: float) -> optim.Optimizer:
     head_params = list(map(id, model.classifier.parameters()))
     base_params = list(filter(lambda p: id(p) not in head_params, model.parameters()))
 
@@ -28,7 +28,7 @@ def get_optimizer(model,
     ], weight_decay=weight_decay)
     return optimizer
 
-def get_criterion():
+def get_criterion() -> nn.Module:
     return nn.CrossEntropyLoss()
 
 if __name__ == "__main__":

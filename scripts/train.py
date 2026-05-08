@@ -1,51 +1,14 @@
-import json
 import torch
 import numpy as np
 import pandas as pd
-import sys
-import logging
-from logging.handlers import RotatingFileHandler
 from datetime import datetime
 from sklearn.metrics import f1_score
 from src.models.classifier import create_model, get_criterion, get_optimizer
 from src.core.config import settings
 from src.data.dataset import loader
 from src.data.transform import train_transform, val_transform
-
-# Setup Logger
-def setup_logging(log_dir):
-    logger = logging.getLogger(__name__)
-    if logger.hasHandlers():
-        return logger
-    logger.setLevel(logging.DEBUG)
-
-    # Console handler
-    c_handler = logging.StreamHandler(sys.stdout)
-    c_handler.setLevel(logging.INFO)
-
-    # File handler
-    f_handler = RotatingFileHandler(log_dir, maxBytes=5*1024*1024, backupCount=3)
-    f_handler.setLevel(logging.DEBUG)
-
-    c_format = logging.Formatter('%(name)s - %(levelname)s - %(message)s')
-    f_format = logging.Formatter('%(asctime)s - %(name)s - %(levelname)s - %(message)s')
-
-    c_handler.setFormatter(c_format)
-    f_handler.setFormatter(f_format)
-
-    logger.addHandler(c_handler)
-    logger.addHandler(f_handler)
-
-    return logger
-
-# Util to create label_map and store it as 'models/label_map.json' 
-def create_label_map(dataframe):
-    unique_labels = sorted(dataframe['label'].unique())
-    label_map = {label : i for i, label in enumerate(unique_labels)}
-    logger.debug(f"Final Mapping: {label_map}")
-    with open(MODEL_DIR / "label_map.json", "w") as f:
-        json.dump(label_map, f)
-    return label_map
+from src.core.logging import setup_logging
+from src.data.utils import create_label_map
 
 if __name__ == "__main__":
     # Reading from .env file
@@ -69,7 +32,7 @@ if __name__ == "__main__":
     device = torch.device("cuda" if torch.cuda.is_available() else "cpu")
 
     # Encoding Labels
-    label_map = create_label_map(train_df)
+    label_map = create_label_map(train_df, MODEL_DIR / "label_map.json")
     train_df['label_idx'] = train_df['label'].map(label_map)
     val_df['label_idx'] = val_df['label'].map(label_map)
 

@@ -22,3 +22,21 @@
 2026-05-08 05:29:14,004 - __main__ - INFO -   >>> New Best Model Saved! (F1: 0.8819)
 2026-05-08 05:29:14,004 - __main__ - INFO - Epoch 9/10 | Loss: 0.7335 | Val F1: 0.8819
 2026-05-08 05:30:38,751 - __main__ - INFO - Epoch 10/10 | Loss: 0.7226 | Val F1: 0.8768
+2026-05-08 07:36:34,178 - src.core.logging - INFO -   >>> New Best Model Saved! (F1: 0.7760)
+2026-05-08 07:36:34,181 - src.core.logging - INFO - Epoch 1/10 | Loss: 1.1482 | Val F1: 0.7760
+2026-05-08 08:02:41,911 - src.core.logging - INFO -   >>> New Best Model Saved! (F1: 0.7833)
+2026-05-08 08:02:41,924 - src.core.logging - INFO - Epoch 1/10 | Loss: 1.1565 | Val F1: 0.7833
+2026-05-08 08:08:14,514 - src.core.logging - INFO -   >>> New Best Model Saved! (F1: 0.7992)
+2026-05-08 08:08:14,519 - src.core.logging - INFO - Epoch 1/10 | Loss: 1.1764 | Val F1: 0.7992
+2026-05-08 08:09:49,433 - src.core.logging - INFO -   >>> New Best Model Saved! (F1: 0.8268)
+2026-05-08 08:09:49,437 - src.core.logging - INFO - Epoch 2/10 | Loss: 0.9893 | Val F1: 0.8268
+2026-05-08 08:11:20,007 - src.core.logging - INFO -   >>> New Best Model Saved! (F1: 0.8581)
+2026-05-08 08:11:20,007 - src.core.logging - INFO - Epoch 3/10 | Loss: 0.9012 | Val F1: 0.8581
+2026-05-08 08:12:47,810 - src.core.logging - INFO - Epoch 4/10 | Loss: 0.8211 | Val F1: 0.8363
+2026-05-08 08:14:15,637 - src.core.logging - INFO - Epoch 5/10 | Loss: 0.8053 | Val F1: 0.8314
+2026-05-08 08:15:46,555 - src.core.logging - INFO -   >>> New Best Model Saved! (F1: 0.8967)
+2026-05-08 08:15:46,556 - src.core.logging - INFO - Epoch 6/10 | Loss: 0.7837 | Val F1: 0.8967
+2026-05-08 08:17:15,301 - src.core.logging - INFO - Epoch 7/10 | Loss: 0.7574 | Val F1: 0.8922
+2026-05-08 08:18:42,595 - src.core.logging - INFO - Epoch 8/10 | Loss: 0.7945 | Val F1: 0.8821
+2026-05-08 08:20:13,761 - src.core.logging - INFO -   >>> New Best Model Saved! (F1: 0.8973)
+2026-05-08 08:20:13,762 - src.core.logging - INFO - Epoch 9/10 | Loss: 0.7139 | Val F1: 0.8973

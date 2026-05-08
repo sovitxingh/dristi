@@ -6,6 +6,8 @@ __pycache__/
 .venv/
 venv/
 env/
+logs/
+reports/
 .pytest_cache/
 
 # PyTorch/ML models
